@@ -1,10 +1,10 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-30T16:13:31.420Z",
+  "updatedAt": "2026-11-30T16:14:32.093Z",
   "host": "Rons-MacBook-Pro-2.local",
   "enc": {
     "alg": "PBKDF2-SHA256-100000/AES-256-GCM",
-    "nonce": "oAY/kQhNW9DzAK8c",
-    "payload": "MsIRllqv3xAXCiaEytHCiKbUy/uGJRxov8YNYiL7N/Ju9bSmlkUtcaSVUQ3nsL++qcPPluIFW3sBQ+p+MglZBeaFxw4PIkp+upGLcsaCqWBjhkyWJwDXd5Xit5MgbRjXWsFNz/V63OpvgKtl3BdzOHJI0ro50MKgP6oGOsUm+4dsTZT09DZ4fDhZEnrl8OPwP95wS+xUVA/vPHZmd18QMP9acrnKgDejwyWzy0W1U0lBDr35h9nNmVLLjoCgTxmjwoXPgp7eKzIsrCkyThasWEscQ9UDl+7afFhFUZiJUrVw14PtigF9021hHRnmOmpfcGAcVZX4GSHATy0S4TEO9Ki4pjKTIA7IhYEsvejlE6Hm1GwQVk6gK6CqwL8hAz91J7Viwla9F6nxaN8XFnydC03YmfclL2JHIZIAb9zCC4t1MwrJgBkcPfxB5OI4ZbdGpSch94M5YfNvbTnUpwF1cZt7uaPXXGGxYBkZcz4catCXx4pt9ZlTZAYFqxBej+7mRdYIyOdp4AxfgNiEry+bO3YiFi4Psf4aeLndzgoDvWC8ZWZrnp95FDJoePykDKAmq1PNfTkf0Wvr/yWqv5retk7dw9JcLU1jqrSUtgjEPwN4vZfYOmTLvPtRhPTs+0hNR86JDGX2vV3XRlTnwzOjqEv1SuSGinSK6OWkTxCJCd2w6MFuIEk/QLrkEtS2lgQQQJbaR5HJ6H7PQoEBaTHKVWJnnvG3mPYpIcybUfp6MdgDZs8ZCOGt3XzkgnluwIi6ftT8zA3VbpNy"
+    "nonce": "m4tMVekU7KX/DXXR",
+    "payload": "JzJFZItcgSDbe2J5MYuFsv3lv1oEofky+qSp3aJMj8kHBQoujpIxKXexntEiXde19v55sCI/VyA9vV+ADOcsd+cKcjqKHIsOsVFJyZnXx1C1BaY6TWY8/R57dUAGc7yhHbWU6gtR3ugezOzGMrlFa2jtfsDOSR1so+QC1KMwN7jWYcGwaeNqRcgztqWd5pViA9l0HSkSphqGQ5qYyrBz3ls3wajSW1mDSeRipp0ltKHLCvwsWmiuzRD0/j6jlIgUo/MQiqCawPY3Czj0IRlnWRIS5c1zfyfWe81KxpkBQ3a5C811/sH0SAnNv5lYCpJABW662tNqzFzvtaFth3coTiSVxG9Wjmonrb2wngPqnKHPdjxdoeD4xj6e6mAEVwltJlQ13jgZ39W13Z1IuvzJ90yoncn8erbORIM3F+htrSw2FgJ7GCNUCHj5aeTZVEsYIl0b/YCQz1NGxXLNXdnntVC2cd5Ek8W7/uQyPg7uw/yLh8HgciMdSQdLZ5kF/+iZvo6N6gD/6qu5Dx/gJ8wO0yf36rD4ije20k/jCeqEWGyz7d1vdD/pLQ+BmywKNRI/oDsBwdxsMbUzbB3ODlEvXDtXkDmhPVtjF9GsSfPKbG29lmZED7YMhxMw+7MO3LeGgIzRjrivbMBaC1V3eA5t3IWEBGOoD3Cb/SHS+e75x/XQnJM/zvtyUDaye6SGouss8aKId91RdJDMgwaQnXWz8Os5Ouy9TeLwyd9ZzhNmz9f5rGLnU8ZwQCFeyQeAcaCYS1kzvWal0mtv"
   }
 }
